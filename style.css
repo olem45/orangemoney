@@ -1,0 +1,107 @@
+body{
+    font-family: arial,sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+.container{
+    background: #fff;
+    width: 320px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(16, 24,40, 0.06);
+    text-align: center;
+}
+.banner{
+    background: #fff3cd;
+    color: #6b4a00;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    border: 1px solid rgba(0,0,0,0.64);
+}
+.logo{
+    width: 120px;
+    margin: 8px auto 12px auto;3
+    display: block;
+}
+h2{
+    color: #0b5fa5;
+    margin-bottom: 6px;
+}
+p{
+    color: #444;
+    margin-bottom: 12px;
+}
+input[type="text"], input[type="password"] {
+   width: 88%;
+   padding: 10px;
+   margin: 8px 0;
+   border-radius: 6px;
+   border: 1px solid #d6dbe6;
+   font-size: 15px;
+}
+.btn, button{
+    display: inline-block;
+    width: 90%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #0275d8;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+}
+.note{
+    color: #666;
+    font-size: 13px;
+    margin-top: 10px;
+}
+.solde{
+    font-size: 20px;
+    color: #1b7a3a;
+    margin: 10px O 8px 0;
+    font-weight: 700;
+}
+.history{
+    text-align: left;
+    margin-top: 12px;
+}
+.items{
+    padding: 8px 0;
+    border-bottom: 1px dashed #e6e9ef;
+    font-size: 14px;
+    color: #333;
+}
+pre.logs{
+    background: #fbfbfd;
+    border: 1px solid #eef2f7;
+    padding: 8px;
+    border-radius: 8px;
+    max-height: 180px;
+    overflow: auto;
+    text-align: left;
+    white-space: pre-wrap;
+    font-size: 13px;
+}
+
+.loader{
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #0280e6;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 18px auto;
+    animation: spin 1s linear infinite;
+}
+@keyframes spin {
+    0%{ transform: rotate(0deg);} 100%
+    { transform:rotate (360deg) ;}
+}
